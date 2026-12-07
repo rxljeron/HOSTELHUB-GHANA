@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hostel Details | HOSTELHUB GHANA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">HOSTELHUB<span> GHANA</span></a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="hostels.html" class="active">Find Hostels</a>
+            <a href="universities.html">Universities</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html" class="nav-button">Sign In</a>
+        </div>
+
+        <button class="menu-toggle">☰</button>
+    </nav>
+
+    <section class="hostel-detail-header">
+    <div class="container">
+        <span>HOSTELHUB GHANA / HOSTEL DETAILS</span>
+        <h1 id="detailHostelName">Heavens Gate Hostel</h1>
+        <p id="detailLocation">UPSA Area, Accra</p>
+    </div>
+</section>
+
+<section class="container hostel-detail-content">
+
+    <div class="hostel-gallery">
+        <img id="mainHostelImage"
+             src="images/hostels/heavens-gate.jpg"
+             alt="Hostel photograph">
+        <div id="hostelThumbnails"></div>     
+    </div>
+
+    <div class="hostel-information">
+        <button id="favouriteButton" class="favourite-button">
+    ♡ Save to Favourites
+</button>
+        <h2>About This Hostel</h2>
+        <p id="detailDescription">
+            Explore student accommodation around the UPSA campus.
+        </p>
+
+        <div class="hostel-facts">
+            <div>
+                <strong>University</strong>
+                <span id="detailUniversity">UPSA</span>
+            </div>
+
+            <div>
+                <strong>Price</strong>
+                <span>To be confirmed</span>
+            </div>
+
+            <div>
+                <strong>Room Types</strong>
+                <span>To be confirmed</span>
+            </div>
+
+            <div>
+                <strong>Availability</strong>
+                <span>Contact hostel management</span>
+            </div>
+        </div>
+        <div class="availability-status">
+    <strong>Room Availability</strong>
+    <span id="detailAvailability">Contact management to confirm</span>
+</div>
+    <div class="verification-status">
+    <strong>Hostel Verification</strong>
+    <span id="detailVerification">🟡 Not Yet Verified</span>
+</div>
+    </div>
+
+    <div class="hostel-facilities">
+
+    <h2>Hostel Facilities & Amenities</h2>
+    <p>Explore the facilities available at this accommodation.</p>
+
+    <div class="facilities-grid" id="facilitiesList">
+
+        
+
+    </div>
+
+</div>
+
+<!-- ROOM TYPES & PRICING -->
+
+<div class="room-pricing">
+
+    <h2>Room Types & Pricing</h2>
+    <p>Compare available room options and their semester rates.</p>
+
+    <div id="roomPricingList"></div>
+
+    <p class="pricing-note">
+        Note: Prices are reported rates and should be confirmed with hostel management before payment.
+    </p>
+
+</div>
+
+<!-- HOSTEL CONTACT INFORMATION -->
+
+<div class="hostel-contact">
+
+    <h2>Contact Hostel Management</h2>
+    <p>Get in touch directly to confirm room availability and current prices.</p>
+
+    <div id="hostelContactDetails"></div>
+
+ <!-- WHATSAPP CONTACT OPTIONS -->
+
+<div id="whatsappButtons"></div>
+
+</div>
+
+<!-- HOSTEL LOCATION & DIRECTIONS -->
+
+<div class="hostel-location">
+
+    <h2>Location & Directions</h2>
+
+    <p>Find this hostel and get directions to its location.</p>
+
+    <div id="hostelMap">
+        <p>Hostel location map will appear here.</p>
+    </div>
+
+    <a id="directionsButton" href="#" target="_blank">
+        📍 Get Directions
+    </a>
+
+</div>
+
+<!-- STUDENT REVIEWS & RATINGS -->
+
+<div class="hostel-reviews">
+
+    <h2>Student Reviews & Ratings</h2>
+
+    <p>See what students think about this hostel.</p>
+
+    <!-- HOSTEL AVERAGE RATING -->
+
+<div class="rating-summary">
+
+    <div class="rating-score">
+        <h3 id="averageRating">0.0</h3>
+        <span>⭐ Average Rating</span>
+        <p id="totalReviews">0 student reviews</p>
+    </div>
+
+</div>
+
+    <div id="reviewsList">
+        <p>No reviews yet. Be the first to review this hostel!</p>
+    </div>
+
+    <div class="review-form">
+
+        <h3>Share Your Experience</h3>
+
+        <label for="reviewName">Your Name</label>
+        <input type="text" id="reviewName" placeholder="Enter your name">
+
+        <label for="reviewRating">Your Rating</label>
+        <select id="reviewRating">
+            <option value="5">★★★★★ - Excellent</option>
+            <option value="4">★★★★ - Very Good</option>
+            <option value="3">★★★ - Good</option>
+            <option value="2">★★ - Fair</option>
+            <option value="1">★ - Poor</option>
+        </select>
+
+        <label for="reviewComment">Your Review</label>
+        <textarea id="reviewComment" placeholder="Tell us about your experience..."></textarea>
+
+        <button type="button" id="submitReview">Submit Review</button>
+
+    </div>
+
+</div>
+
+</section>
+
+    <script src="js/details.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
